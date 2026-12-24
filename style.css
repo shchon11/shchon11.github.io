@@ -13,16 +13,18 @@ a{color:#0b57b0;text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{text-decoration-thickness:2px}
 .links{display:flex;flex-wrap:wrap;gap:4px 18px;margin-bottom:0}
 .links>span,dt{color:#5d6368}
+.lab{display:inline-block;margin-top:24px}
+.lab img{display:block;width:240px;height:auto}
 button{font:inherit;font-size:14px;color:#5d6368;background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 a:focus-visible,button:focus-visible{outline:2px solid #0b57b0;outline-offset:3px}
 article{display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:start}
 article+article{margin-top:32px}
 article img{width:100%;height:auto;display:block;border-radius:4px}
 dl{margin:0}
-dl div{display:grid;grid-template-columns:120px 1fr;gap:16px;margin-bottom:8px}
+dl div{display:grid;grid-template-columns:150px 1fr;gap:16px;margin-bottom:8px}
 dd{margin:0}
 @media(max-width:560px){
   main{padding:40px 20px 64px}
   article{grid-template-columns:1fr;gap:12px}
-  dl div{grid-template-columns:100px 1fr;gap:12px}
+  dl div{grid-template-columns:138px 1fr;gap:12px}
 }

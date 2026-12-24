@@ -6,8 +6,8 @@ Reviewed 24 September 2026.
 
 Seonghyun Chon supplied the education, internship dates, and competition results:
 
-- Hanyang University, Department of Automotive Engineering; B.S. in progress, March 2021–present; Automotive Software double major confirmed in the owner's research-lab self-introduction.
-- Undergraduate Research Intern, IRCV Lab, February 2026–present.
+- Hanyang University, Department of Automotive Engineering; B.S., March 2021–February 2027 (expected conferral), GPA 4.02/4.5; Automotive Software minor. Supplied by the owner, December 2026.
+- Undergraduate Research Intern, IRCV Lab, February–December 2026; M.S. student, IRCV Lab, from January 2027.
 - LG Electronics Industry-Academia Scholar, September 2025–present, directly confirmed by Seonghyun Chon. This is a scholarship, not employment.
 - Grand Prize, 1/10th division, 4th International University Student EV Self-Driving Competition, July 2025; Team ChaChaPing.
 - Second President, MiRu Automotive Software Club, September–December 2025, confirmed by the public organization profile.
