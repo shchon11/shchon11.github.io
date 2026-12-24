@@ -17,7 +17,7 @@ Open http://localhost:8000. GitHub Pages publishes the root of `main`; `.nojekyl
 ## Update
 
 - Content: `index.html`. English and Korean sit next to each other (`class="en"` / `class="ko"`).
-- Styles: `style.css`. Language toggle: `script.js`.
+- Styles: `site.css`. Language toggle: `site.js`.
 - Project thumbnails (480x320): `assets/thumbs/`.
 - Downloadable CV: replace `assets/Seonghyun-Chon-CV.pdf`.
 
