@@ -6,7 +6,7 @@ Reviewed 24 September 2026.
 
 Seonghyun Chon supplied the education, internship dates, and competition results:
 
-- Hanyang University, Department of Automotive Engineering; B.S., March 2021–February 2027 (expected conferral), GPA 4.02/4.5; Automotive Software minor. Supplied by the owner, December 2026.
+- Hanyang University, Department of Automotive Engineering; B.S., March 2021–February 2027 (expected conferral), GPA 4.03/4.5 (major 4.07); Automotive Software minor. Supplied by the owner, December 2026.
 - Undergraduate Research Intern, IRCV Lab, February–December 2026; M.S. student, IRCV Lab, from January 2027.
 - LG Electronics Industry-Academia Scholar, September 2025–present, directly confirmed by Seonghyun Chon. This is a scholarship, not employment.
 - Grand Prize, 1/10th division, 4th International University Student EV Self-Driving Competition, July 2025; Team ChaChaPing.
